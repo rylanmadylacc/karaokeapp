@@ -135,9 +135,9 @@ class LanRemoteServer(
         const res = await fetch('/api/state');
         const st = await res.json();
         document.getElementById('nowPlaying').innerText =
-          `Now Playing: ${st.currentSongTitle} (${st.queueSize} in queue)`;
+          'Now Playing: ' + st.currentSongTitle + ' (' + st.queueSize + ' in queue)';
         document.getElementById('vocalBtn').innerText =
-          `Vocal Guide: ${st.vocalGuideOn ? 'ON' : 'OFF'}`;
+          'Vocal Guide: ' + (st.vocalGuideOn ? 'ON' : 'OFF');
         document.getElementById('pitchVal').innerText =
           (st.pitchSemitones > 0 ? '+' : '') + st.pitchSemitones;
       } catch (e) {}
